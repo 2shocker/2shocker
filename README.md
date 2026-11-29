@@ -1,5 +1,3 @@
-<img width="540" height="324" alt="0422f523c79f66dc631e79c62feafdf4" src="https://github.com/user-attachments/assets/2fb9f47b-e260-43df-8114-9b828ceea172" />
+<img width="736" height="256" alt="b1bb299ee3e6f16dd14b192b64a5e528" src="https://github.com/user-attachments/assets/b6815b0b-141c-4f36-83ae-11b6d24cfa96" />
 
-
-    - Prns. You can use any, but here are mine
-    He/him, she/her, fang/fangself, it/it's, they/them. Etc
+Wip 🤣✌️ 
